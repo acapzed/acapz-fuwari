@@ -1,7 +1,7 @@
 ---
-title: first post
+title: 블로그를 열며
 published: 2026-04-24
-description: first post
+description: 다시 시작해보는 블로그
 tags: [Essay]
 category: Essay
 draft: false

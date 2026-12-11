@@ -1,7 +1,7 @@
 ---
 title: "로아 시뮬레이터 개발기"
 published: 2026-04-29
-description: "로스트아크라는 RPG게임의 시뮬레이터 서비스를 만드는 기록"
+description: "게임시뮬레이터 서비스를 만든 마일스톤"
 image: "./lostarksim_title.svg"
 tags: [Project, Dev, Lostarksim]
 category: Project
